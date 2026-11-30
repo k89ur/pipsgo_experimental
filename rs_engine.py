@@ -13,7 +13,7 @@ import pandas as pd
 import requests
 import yfinance as yf
 
-NSE_URL = "https://archives.nseindia.com/content/equities/EQUITY_L.csv"
+NSE_URL = "https://nsearchives.nseindia.com/content/equities/EQUITY_L.csv"
 SECTOR_INDUSTRY_URL = "https://drive.google.com/uc?export=download&id=1Auelz4iprUIV578TPc_C5i_EEol43i9c"
 STOCK_INDEX_URL = "https://drive.google.com/uc?export=download&confirm=t&id=19auf-ZldcujlMEiznNUMYTFBiokST2ro"
 DEFAULT_BATCH_SIZE = 150
